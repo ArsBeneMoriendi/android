@@ -1,4 +1,4 @@
-<resources>
+<resources xmlns:tools="http://schemas.android.com/tools" tools:locale="pl">
     <string name="ponow_odczyt">Ponów wczytywanie</string>
     <string name="app_name">Druga_gr2</string>
     <string name="adres_miasto">Miasto</string>
@@ -21,4 +21,30 @@
     <string name="osoba_nie_istnieje">Ta osoba już nie istnieje.</string>
     <string name="blad_odczytu">Nie udało się odczytać danych z bazy.</string>
     <string name="blad_zapisu">Nie udało się zapisać zmian. Dane formularza zostały zachowane. Spróbuj ponownie.</string>
+    <string name="lista_osob">Lista osób</string>
+    <string name="szczegoly_osoby">Szczegóły osoby</string>
+    <string name="dane_osobowe">Dane osobowe</string>
+    <string name="dane_adresowe">Dane adresowe</string>
+    <string name="imie">Imię</string>
+    <string name="imie_nazwisko">%1$s %2$s</string>
+    <string name="nazwisko">Nazwisko</string>
+    <string name="miejscowosc">Miejscowość</string>
+    <string name="brak_przypisanego_adresu">Brak przypisanego adresu</string>
+    <string name="brak_wybranej_osoby">Nie wybrano osoby.</string>
+    <string name="wczytywanie">Wczytywanie…</string>
+    <string name="zapisywanie">Zapisywanie…</string>
+    <string name="usuwanie">Usuwanie…</string>
+    <string name="blad_usuwania">Nie udało się usunąć osoby. Spróbuj ponownie.</string>
+    <string name="edytuj">Edytuj</string>
+    <string name="zapisz">Zapisz</string>
+    <string name="dodaj">Dodaj</string>
+    <string name="filtruj">Filtruj</string>
+    <string name="pusta_lista">Brak osób spełniających kryteria.</string>
+    <string name="filtrowanie">Filtrowanie</string>
+    <string name="szukaj">Szukaj</string>
+    <string name="imie_lub_nazwisko">Imię lub nazwisko</string>
+    <string name="sortowanie">Sortowanie według nazwiska</string>
+    <string name="rosnaco">Rosnąco</string>
+    <string name="malejaco">Malejąco</string>
+    <string name="zastosuj">Zastosuj</string>
 </resources>

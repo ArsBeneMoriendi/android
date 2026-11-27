@@ -1,84 +1,14 @@
 <?xml version="1.0" encoding="utf-8"?>
-<LinearLayout
-    xmlns:android="http://schemas.android.com/apk/res/android"
-    xmlns:tools="http://schemas.android.com/tools"
-    android:layout_width="match_parent"
-    android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:padding="16dp">
-
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical">
-
-        <TextView
-            android:layout_width="90dp"
-            android:layout_height="wrap_content"
-            android:text="Szukaj:"/>
-
-        <EditText
-            android:id="@+id/edtSzukaj"
-            android:layout_width="190dp"
-            android:layout_height="wrap_content"
-            android:hint="Imię lub nazwisko"
-            android:inputType="text"/>
-    </LinearLayout>
-
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:gravity="center_vertical"
-        android:padding="12dp">
-
-        <TextView
-            android:layout_width="90dp"
-            android:layout_height="wrap_content"
-            android:text="Sortowanie:"/>
-
-        <RadioGroup
-            android:id="@+id/rgSortowanie"
-            android:layout_width="190dp"
-            android:layout_height="wrap_content"
-            android:orientation="vertical"
-            android:checkedButton="@id/rbRosnaco">
-
-            <RadioButton
-                android:id="@+id/rbRosnaco"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Rosnąco"/>
-
-            <RadioButton
-                android:id="@+id/rbMalejaco"
-                android:layout_width="wrap_content"
-                android:layout_height="wrap_content"
-                android:text="Malejąco"/>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/szukaj"/>
+        <EditText android:id="@+id/edtSzukaj" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:hint="@string/imie_lub_nazwisko" android:inputType="text" android:importantForAutofill="no"/>
+        <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:layout_marginBottom="12dp" android:text="@string/sortowanie" android:textAppearance="?android:attr/textAppearanceLarge" android:accessibilityHeading="true"/>
+        <RadioGroup android:id="@+id/rgSortowanie" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:checkedButton="@id/rbRosnaco">
+            <RadioButton android:id="@+id/rbRosnaco" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/rosnaco"/>
+            <RadioButton android:id="@+id/rbMalejaco" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="48dp" android:text="@string/malejaco"/>
         </RadioGroup>
+        <Button android:id="@+id/btnZastosuj" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/zastosuj"/>
+        <Button android:id="@+id/btnWrocFiltr" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/adres_wroc"/>
     </LinearLayout>
-
-    <!--przyciski-->
-    <LinearLayout
-        android:layout_width="wrap_content"
-        android:layout_height="wrap_content"
-        android:orientation="horizontal"
-        android:layout_marginTop="20dp">
-
-        <Button
-            android:id="@+id/btnWrocFiltr"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:layout_marginEnd="12dp"
-            android:text="Wróć"/>
-
-        <Button
-            android:id="@+id/btnZastosuj"
-            android:layout_width="wrap_content"
-            android:layout_height="wrap_content"
-            android:text="Zastosuj"/>
-
-    </LinearLayout>
-
-</LinearLayout>
+</ScrollView>

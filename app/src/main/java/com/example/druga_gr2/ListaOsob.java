@@ -3,6 +3,8 @@ package com.example.druga_gr2;
 import android.content.Context;
 import android.os.Handler;
 import android.os.Looper;
+import androidx.lifecycle.LiveData;
+import androidx.lifecycle.Transformations;
 import com.example.druga_gr2.database.AdresEntity;
 import com.example.druga_gr2.database.AppDatabase;
 import com.example.druga_gr2.database.OsobaEntity;
@@ -49,6 +51,20 @@ public class ListaOsob {
             }
             return wynik;
         }, callback);
+    }
+
+    public LiveData<List<Osoba>> obserwujOsoby() {
+        return Transformations.map(database.osobaDao().obserwujOsobyZAdresami(), relacje -> {
+            List<Osoba> wynik = new ArrayList<>();
+            for (OsobaZAdresem relacja : relacje) wynik.add(model(relacja));
+            return wynik;
+        });
+    }
+
+    public LiveData<Osoba> obserwujOsobe(String uuid) {
+        sprawdzUuid(uuid);
+        return Transformations.map(database.osobaDao().obserwujOsobeZAdresem(uuid),
+                relacja -> relacja == null ? null : model(relacja));
     }
 
     public void pobierzOsobe(String uuid, Callback<Osoba> callback) {

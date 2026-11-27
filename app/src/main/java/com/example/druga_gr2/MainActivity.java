@@ -18,7 +18,7 @@ public class MainActivity extends AppCompatActivity {
 
         MaterialToolbar toolbar = findViewById(R.id.toolbar);
         setSupportActionBar(toolbar);
-        getSupportActionBar().setTitle("Lista osób");
+        getSupportActionBar().setTitle(R.string.lista_osob);
 
         ViewCompat.setOnApplyWindowInsetsListener(findViewById(R.id.main), (v, insets) -> {
             Insets systemBars = insets.getInsets(WindowInsetsCompat.Type.systemBars());
@@ -30,13 +30,19 @@ public class MainActivity extends AppCompatActivity {
             getSupportFragmentManager()
                     .beginTransaction()
                     .setReorderingAllowed(true)
-                    .replace(R.id.fragmentContainer, ListaOsobFragment.class, null)
+                    .replace(R.id.fragmentContainer, RecyclerOsobyFragment.class, null)
                     .commit();
         }
     }
 
     @Override
     public boolean onSupportNavigateUp() {
+        androidx.fragment.app.Fragment aktualny = getSupportFragmentManager()
+                .findFragmentById(R.id.fragmentContainer);
+        if (aktualny instanceof EdytujOsobaFragment
+                && ((EdytujOsobaFragment) aktualny).zajety()) return true;
+        if (aktualny instanceof SzczegolyOsobyFragment
+                && ((SzczegolyOsobyFragment) aktualny).zajety()) return true;
         if(getSupportFragmentManager().getBackStackEntryCount() >0){
             getSupportFragmentManager().popBackStack();
             return true;

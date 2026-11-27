@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android" android:layout_width="match_parent" android:layout_height="match_parent" android:fillViewport="true">
+    <LinearLayout android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical" android:padding="16dp">
+        <TextView android:id="@+id/txtStanOsoby" android:layout_width="match_parent" android:layout_height="wrap_content" android:accessibilityLiveRegion="polite" android:text="@string/wczytywanie" android:padding="8dp"/>
+        <LinearLayout android:id="@+id/daneOsoby" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:layout_marginBottom="12dp" android:text="@string/dane_osobowe" android:textAppearance="?android:attr/textAppearanceLarge" android:accessibilityHeading="true"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/imie" android:labelFor="@id/txtImie"/>
+            <TextView android:id="@+id/txtImie" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:layout_marginBottom="8dp" android:textAppearance="?android:attr/textAppearanceMedium" android:textIsSelectable="true"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/nazwisko" android:labelFor="@id/txtNazwisko"/>
+            <TextView android:id="@+id/txtNazwisko" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:layout_marginBottom="8dp" android:textAppearance="?android:attr/textAppearanceMedium" android:textIsSelectable="true"/>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:layout_marginBottom="12dp" android:text="@string/dane_adresowe" android:textAppearance="?android:attr/textAppearanceLarge" android:accessibilityHeading="true"/>
+            <TextView android:id="@+id/txtBrakAdresu" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="16dp" android:text="@string/brak_przypisanego_adresu"/>
+            <LinearLayout android:id="@+id/polaAdresu" android:layout_width="match_parent" android:layout_height="wrap_content" android:orientation="vertical">
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/miejscowosc" android:labelFor="@id/txtMiasto"/>
+                <TextView android:id="@+id/txtMiasto" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:layout_marginBottom="8dp" android:textAppearance="?android:attr/textAppearanceMedium" android:textIsSelectable="true"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/adres_kod_pocztowy" android:labelFor="@id/txtKodPocztowy"/>
+                <TextView android:id="@+id/txtKodPocztowy" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:layout_marginBottom="8dp" android:textAppearance="?android:attr/textAppearanceMedium" android:textIsSelectable="true"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/adres_ulica" android:labelFor="@id/txtUlica"/>
+                <TextView android:id="@+id/txtUlica" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:layout_marginBottom="8dp" android:textAppearance="?android:attr/textAppearanceMedium" android:textIsSelectable="true"/>
+                <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/adres_numer_domu" android:labelFor="@id/txtNumerDomu"/>
+                <TextView android:id="@+id/txtNumerDomu" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:layout_marginBottom="8dp" android:textAppearance="?android:attr/textAppearanceMedium" android:textIsSelectable="true"/>
+            </LinearLayout>
+        </LinearLayout>
+        <Button android:id="@+id/btnEdytuj" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/edytuj"/>
+        <Button android:id="@+id/btnUsunOsobe" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/usun_osobe"/>
+    </LinearLayout>
+</ScrollView>
