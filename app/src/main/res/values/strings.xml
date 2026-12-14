@@ -47,4 +47,14 @@
     <string name="rosnaco">Rosnąco</string>
     <string name="malejaco">Malejąco</string>
     <string name="zastosuj">Zastosuj</string>
+    <string name="lokalizacja_na_mapie">Lokalizacja na mapie</string>
+    <string name="wyszukiwanie_lokalizacji">Wyszukiwanie lokalizacji…</string>
+    <string name="lokalizacja_nieznaleziona">Nie znaleziono lokalizacji podanego adresu</string>
+    <string name="lokalizacja_niejednoznaczna">Znaleziono kilka pasujących adresów</string>
+    <string name="blad_geokodowania">Nie udało się pobrać lokalizacji. Sprawdź połączenie z Internetem</string>
+    <string name="blad_mapy">Nie udało się załadować mapy</string>
+    <string name="wczytywanie_mapy">Wczytywanie mapy…</string>
+    <string name="sprobuj_ponownie">Spróbuj ponownie</string>
+    <string name="tresc_callout">%1$s\n%2$s</string>
+    <string name="stany_mapy">%1$s\n%2$s</string>
 </resources>

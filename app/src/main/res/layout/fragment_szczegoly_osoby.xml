@@ -20,6 +20,11 @@
                 <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/adres_numer_domu" android:labelFor="@id/txtNumerDomu"/>
                 <TextView android:id="@+id/txtNumerDomu" android:layout_width="match_parent" android:layout_height="wrap_content" android:minHeight="32dp" android:layout_marginBottom="8dp" android:textAppearance="?android:attr/textAppearanceMedium" android:textIsSelectable="true"/>
             </LinearLayout>
+            <TextView android:layout_width="match_parent" android:layout_height="wrap_content" android:layout_marginTop="20dp" android:layout_marginBottom="12dp" android:text="@string/lokalizacja_na_mapie" android:textAppearance="?android:attr/textAppearanceLarge" android:accessibilityHeading="true"/>
+            <ProgressBar android:id="@+id/postepMapy" android:layout_width="wrap_content" android:layout_height="wrap_content" android:layout_gravity="center_horizontal" android:visibility="gone" android:contentDescription="@string/wyszukiwanie_lokalizacji"/>
+            <TextView android:id="@+id/txtStanMapy" android:layout_width="match_parent" android:layout_height="wrap_content" android:paddingBottom="8dp" android:accessibilityLiveRegion="polite"/>
+            <com.esri.arcgisruntime.mapping.view.MapView android:id="@+id/mapView" android:layout_width="match_parent" android:layout_height="300dp" android:visibility="gone" android:contentDescription="@string/lokalizacja_na_mapie"/>
+            <Button android:id="@+id/btnPonowMape" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/sprobuj_ponownie" android:visibility="gone"/>
         </LinearLayout>
         <Button android:id="@+id/btnEdytuj" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/edytuj"/>
         <Button android:id="@+id/btnUsunOsobe" android:layout_width="match_parent" android:layout_height="wrap_content" android:text="@string/usun_osobe"/>
